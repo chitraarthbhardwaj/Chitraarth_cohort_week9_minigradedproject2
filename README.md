@@ -1,5 +1,9 @@
 # MP2 · Mini-RAG — Ask Your Documents
 
+**IMPORTANT FILES:**
+a. sherlock_rag_project.zip: Complete project in case of accessibility issues(If any)
+b. Google collab link( executions and workspace): https://colab.research.google.com/drive/1GXOl6vMVD6jqoAhebly_oBh7Yissja1B#scrollTo=0ddb9361
+
 RAG over five Sherlock Holmes story summaries, built with the `openai` and
 `qdrant-client` libraries directly (no LangChain / LlamaIndex).
 
